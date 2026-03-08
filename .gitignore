@@ -1,0 +1,19 @@
+# Build output
+build/
+libs/
+
+# Gradle
+.gradle/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Saved sessions (output folder - do not commit)
+saved/*.json
+
+# OS
+.DS_Store
+Thumbs.db

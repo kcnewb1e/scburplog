@@ -1,0 +1,30 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.scburplog'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly 'net.portswigger.burp.extensions:montoya-api:2023.12.1'
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
+
+jar {
+    archiveFileName = 'scburplog.jar'
+    from {
+        configurations.runtimeClasspath.collect {
+            it.isDirectory() ? it : zipTree(it)
+        }
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
