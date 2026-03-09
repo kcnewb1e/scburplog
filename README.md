@@ -82,7 +82,7 @@ dari Burp, tapi aman di file)
 
 ```bash
 # Clone
-git clone https://github.com/youruser/scburplog.git
+git clone https://github.com/kcnewb1e/scburplog.git
 cd scburplog
 
 # Install JDK if needed
